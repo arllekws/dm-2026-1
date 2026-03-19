@@ -1,8 +1,7 @@
-import News from "@/components/News";
-import { Text, View } from "react-native";
+import Profile from "@/components/Profile";
 
 export default function Index() {
   return (
-    <News/>
+    <Profile/>
   );
 }

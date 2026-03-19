@@ -43,7 +43,10 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font",
+      "expo-image",
+      "expo-web-browser"
     ],
     "updates": {
       "url": "https://u.expo.dev/2db4bdac-f3f5-4a02-902a-21dbb997ab62"
