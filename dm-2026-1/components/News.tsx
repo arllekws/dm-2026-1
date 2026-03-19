@@ -1,4 +1,5 @@
-import { View, Switch, ScrollView, Text, StyleSheet, SafeAreaView, Platform, Image } from "react-native";
+import { View, Switch, ScrollView, Text, StyleSheet, Platform, Image } from "react-native";
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { useState } from "react";
 
 const News: React.FC = () => {
@@ -47,7 +48,6 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
     padding: 24,
-    paddingTop: Platform.OS === 'android' ? 40 : 24,
     borderBottomWidth: 1,
   },
   title: {

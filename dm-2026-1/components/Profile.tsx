@@ -8,7 +8,6 @@ import {
     KeyboardAvoidingView,
     Platform,
     Pressable,
-    SafeAreaView,
     ScrollView,
     StatusBar,
     StyleSheet,
@@ -18,6 +17,7 @@ import {
     TouchableOpacity,
     View
 } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 const IMAGE_DEFAULT = "https://images.unsplash.com/photo-15443423243-94ddf0286df2?auto=format&fit=crop&q=80&w=300&h=300";
 
@@ -221,7 +221,6 @@ const Profile: React.FC<ProfileProps> = () => {
 const styles = StyleSheet.create({
     safeArea: {
         flex: 1,
-        paddingTop: Platform.OS === 'android' ? StatusBar.currentHeight : 0,
     },
     scrollContent: {
         flexGrow: 1,
